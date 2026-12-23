@@ -1,4 +1,4 @@
-import { ESPLoader, Transport } from "https://unpkg.com/esptool-js@0.6.0/bundle.js";
+import { ESPLoader, Transport } from "https://unpkg.com/esptool-js@0.7.1/bundle.js";
 // Previously using local copy of the esptool-js bundle
 //import { ESPLoader, Transport } from "./bundle.js";
 
